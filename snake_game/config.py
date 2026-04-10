@@ -1,0 +1,55 @@
+"""
+游戏配置常量模块
+
+集中管理所有游戏参数，避免魔法数字散落在代码各处
+"""
+
+import os
+
+# 窗口设置
+SCREEN_WIDTH = 800
+SCREEN_HEIGHT = 600
+CELL_SIZE = 20
+FPS = 60
+
+# 游戏区域网格数量
+GRID_WIDTH = SCREEN_WIDTH // CELL_SIZE
+GRID_HEIGHT = SCREEN_HEIGHT // CELL_SIZE
+
+# 颜色定义 (RGB)
+COLOR_BACKGROUND = (20, 20, 20)
+COLOR_GRID_LINE = (40, 40, 40)
+COLOR_SNAKE_HEAD = (0, 200, 0)
+COLOR_SNAKE_BODY = (0, 150, 0)
+COLOR_FOOD = (200, 50, 50)
+COLOR_TEXT = (255, 255, 255)
+COLOR_TEXT_HIGHLIGHT = (255, 255, 0)
+COLOR_BUTTON = (70, 70, 70)
+COLOR_BUTTON_HOVER = (100, 100, 100)
+COLOR_OVERLAY = (0, 0, 0, 180)
+
+# 游戏速度（每秒移动格数）
+INITIAL_SPEED = 8
+SPEED_INCREMENT = 0.5
+MAX_SPEED = 20
+
+# 方向向量
+DIRECTION_UP = (0, -1)
+DIRECTION_DOWN = (0, 1)
+DIRECTION_LEFT = (-1, 0)
+DIRECTION_RIGHT = (1, 0)
+
+# 文件路径
+HIGH_SCORE_FILE = os.path.join(os.path.dirname(__file__), ".highscore")
+
+# 字体设置
+FONT_NAME = "simhei"
+FONT_SIZE_TITLE = 48
+FONT_SIZE_MENU = 32
+FONT_SIZE_SCORE = 24
+
+# 游戏状态枚举值
+STATE_MENU = "menu"
+STATE_PLAYING = "playing"
+STATE_GAME_OVER = "game_over"
+STATE_PAUSED = "paused"
